@@ -1,0 +1,474 @@
+Authorized using stored user info.
+stderr: 'rm' is not recognized as an internal or external command,
+operable program or batch file.
+
+Exporting assets from Unity..........
+
+[ Stage1 ] Assets exported from Unity and staged for further processing
+Found custom rules for sound Assets/01 RESOURCES/Audio/BGM.wav
+  {"channels":1,"startTime":"00:00.000","endTime":"00:00.000","lengthInSeconds":0,"bitrate":128,"script":"","ext":"","name":"Assets/01 RESOURCES/Audio/BGM.wav","isOverride":true}
+Resources:
+{}
+[ Stage2 ] Assets postprocessed and bundled successfully
+Authorized using stored user info.
+MSBuild version 18.8.2+ce25c0108 for .NET Framework
+
+Build started 12/29/2026 4:09:16 PM.
+
+
+
+Project "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj" on node 1 (Rebuild target(s)).
+CoreClean:
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.pdb".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\DOTween.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\TextMeshPro.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UI.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UniversalRenderPipeline.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.AssemblyReference.cache".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.CoreCompileInputs.cache".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.pdb".
+
+GenerateTargetFrameworkMonikerAttribute:
+Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+
+CoreCompile:
+  Setting DOTNET_TieredCompilation to '0'
+
+  C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\Roslyn\csc.exe /noconfig /nowarn:CS0626,1701,1702 /fullpaths /nostdlib+ /errorreport:prompt /warn:4 /define:UNITY_LUNA;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_6000;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;UNITY_2023_1_OR_NEWER;UNITY_2023_2_OR_NEWER;UNITY_2023_3_OR_NEWER;UNITY_6000_0_OR_NEWER;UNITY_6000_0;UNITY_6000_0_78 /highentropyva+ /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\DOTween.1.2.705\lib\net40\DOTween.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.textmeshpro\3.0.6\TextMeshPro.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Vendor\UnityEngine.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ui\1.2.1\UnityEngine.UI.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.urp\7.6\UnityEngine.UniversalRenderPipeline.dll /debug+ /debug:full /optimize- /out:obj\Debug\UnityScriptsCompiler.dll /subsystemversion:6.00 /target:library /warnaserror- /utf8output /langversion:8 "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Barrel.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Block.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Bob.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CameraRig.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterLibrary.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterView.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Enemy.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\GameTypes.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\InputZone.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Kunai.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\PopIn.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Wipe.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs" Properties/AssemblyInfo.cs Sources/OtherDummyScript.cs "obj\Debug\.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+
+  Compilation request Scripts, PathToTool=C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\Roslyn\csc.exe
+
+  CommandLine = ' /noconfig'
+  BuildResponseFile = '/nowarn:CS0626,1701,1702 /fullpaths /nostdlib+ /errorreport:prompt /warn:4 /define:UNITY_LUNA;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_6000;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;UNITY_2023_1_OR_NEWER;UNITY_2023_2_OR_NEWER;UNITY_2023_3_OR_NEWER;UNITY_6000_0_OR_NEWER;UNITY_6000_0;UNITY_6000_0_78 /highentropyva+ /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\DOTween.1.2.705\lib\net40\DOTween.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.textmeshpro\3.0.6\TextMeshPr
+o.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Vendor\UnityEngine.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ui\1.2.1\UnityEngine.UI.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.urp\7.6\UnityEngine.UniversalRenderPipeline.dll /debug+ /debug:full /optimize- /out:obj\Debug\UnityScriptsCompiler.dll /subsystemversion:6.00 /target:library /warnaserror- /utf8output /langversion:8 "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Barrel.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Block.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Bob.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CameraRig.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterLibrary.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterView.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Enemy.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\GameTypes.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\InputZone.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Kunai.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\PopIn.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Wipe.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs" "F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs" Properties/AssemblyInfo.cs Sources/OtherDummyScript.cs "obj\Debug\.NETFramework,Version=v4.7.AssemblyAttributes.cs"'
+
+  Attempting to create process 'C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\Roslyn\VBCSCompiler.exe' "-pipename:JaSzLJ79ohNwuN4YExVd335aZo5AVCxG2mZ7CTAeWIc"
+
+  Setting DOTNET_TieredCompilation to '0'
+
+  Successfully created process with process id 55304
+
+  Attempt to open named pipe 'JaSzLJ79ohNwuN4YExVd335aZo5AVCxG2mZ7CTAeWIc'
+
+  Attempt to connect named pipe 'JaSzLJ79ohNwuN4YExVd335aZo5AVCxG2mZ7CTAeWIc'
+
+  Named pipe 'JaSzLJ79ohNwuN4YExVd335aZo5AVCxG2mZ7CTAeWIc' connected
+
+  Begin writing request for Scripts
+
+  End writing request for Scripts
+  Begin reading response for Scripts
+
+  End reading response for Scripts
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(14,41): warning CS0649: Field 'GameController.retryPanel' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(6,47): warning CS0649: Field 'FxController.explosions' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(26,41): warning CS0649: Field 'LunaController.storeZone' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterLibrary.cs(6,46): warning CS0649: Field 'CharacterLibrary.prefabs' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(40,44): warning CS0649: Field 'LayoutController.killTexts' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(16,40): warning CS0649: Field 'AudioController.killClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(10,46): warning CS0649: Field 'GameController.sound' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(7,42): warning CS0649: Field 'AudioController.source' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(22,42): warning CS0649: Field 'LunaController.musicSource' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(10,39): warning CS0649: Field 'Stage.barrels' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(8,47): warning CS0649: Field 'GameController.library' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(37,44): warning CS0649: Field 'LayoutController.roomTop' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(9,40): warning CS0649: Field 'Tutorial.mark' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(9,40): warning CS0649: Field 'GameController.cameraRig' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Enemy.cs(8,40): warning CS0649: Field 'Enemy.pivot' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(9,38): warning CS0649: Field 'Stage.enemies' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(18,40): warning CS0649: Field 'AudioController.explosionClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(21,40): warning CS0649: Field 'AudioController.masterKillVoice' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(14,45): warning CS0649: Field 'Tutorial.dragText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(18,45): warning CS0649: Field 'Tutorial.demoKunai' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Kunai.cs(7,45): warning CS0649: Field 'Kunai.trail' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(10,40): warning CS0649: Field 'Player.feet' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(14,40): warning CS0649: Field 'AudioController.hitWallClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(11,40): warning CS0649: Field 'Stage.playerStart' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(35,40): warning CS0649: Field 'LayoutController.cameraRig' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(30,42): warning CS0649: Field 'LayoutController.places' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(20,45): warning CS0649: Field 'Tutorial.dim' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(13,42): warning CS0649: Field 'Stage.guide' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(6,37): warning CS0649: Field 'LayoutController.cam' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templat
+es\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(12,40): warning CS0649: Field 'LayoutController.leftCorner' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(20,36): warning CS0649: Field 'GameController.doubleText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(13,39): warning CS0649: Field 'GameController.tutorial' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(20,40): warning CS0649: Field 'AudioController.headshotVoice' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(12,47): warning CS0649: Field 'FxController.confetti' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(7,45): warning CS0649: Field 'GameController.luna' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\InputZone.cs(7,45): warning CS0649: Field 'InputZone.game' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs(7,36): warning CS0649: Field 'TimerView.tens' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(15,46): warning CS0649: Field 'LayoutController.targets' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Enemy.cs(9,40): warning CS0649: Field 'Enemy.feet' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(10,41): warning CS0649: Field 'StageCard.cover' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterView.cs(6,39): warning CS0649: Field 'CharacterView.animator' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(7,47): warning CS0649: Field 'FxController.hits' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(9,36): warning CS0649: Field 'StageCard.playerIcon' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Wipe.cs(11,40): warning CS0649: Field 'Wipe.body' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs(8,36): warning CS0649: Field 'TimerView.ones' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(9,42): warning CS0649: Field 'AudioController.voiceSource' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(17,35): warning CS0649: Field 'GameController.wipe' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(38,44): warning CS0649: Field 'LayoutController.timer' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(31,42): warning CS0649: Field 'LayoutController.portraitPlaces' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(15,40): warning CS0649: Field 'GameController.timer' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs(11,40): warning CS0649: Field 'TimerView.beat' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(22,40): warning CS0649: Field 'AudioController.doubleKillVoice' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(18,36): warning CS0649: Field 'GameController.headshotText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(12,36): warning CS0649: Field 'StageCard.pop' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(19,40): warning CS0649: Field 'AudioController.failClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(8,47): warning CS0649: Field 'FxController.smokes' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(12,45): warning CS0649: Field 'Player.arrowSprite' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(12,40): warning CS0649: Field 'AudioController.webClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(16,45): warning CS0649: Field 'Tutorial.tapText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(10,36): warning CS0649: Field 'RetryPanel.defeatIcon' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(12,42): warning CS0649: Field 'RetryPanel.cards' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(17,40): warning CS0649: Field 'AudioController.kickKillClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(32,42): warning CS0649: Field 'LayoutController.landscapePlaces' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(16,38): warning CS0649: Field 'GameController.stages' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(9,36): warning CS0649: Field 'RetryPanel.defeat' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(15,36): warning CS0649: Field 'Player.kunai' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(24,43): warning CS0649: Field 'LunaController.CTA' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(14,45): warning CS0649: Field 'Player.web' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(16,46): warning CS0649: Field 'LayoutController.portraitSlots' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(17,46): warning CS0649: Field 'LayoutController.landscapeSlots' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(8,38): warning CS0649: Field 'Stage.blocks' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(28,43): warning CS0649: Field 'LayoutController.portraitOnly' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterView.cs(7,50): warning CS0649: Field 'CharacterView.body' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(17,45): warning CS0649: Field 'Tutorial.demoArrow' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(11,41): warning CS0649: Field 'StageCard.selected' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(8,40): warning CS0649: Field 'Player.viewRoot' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(10,40): warning CS0649: Field 'Tutorial.hand' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(15,38): warning CS0649: Field 'Stage.guideEnemies' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterView.cs(9,35): warning CS0649: Field 'CharacterView.hasPoses' is never assigned to, and will always have its default value false [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(11,47): warning CS0649: Field 'FxController.souls' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Wipe.cs(9,37): warning CS0649: Field 'Wipe.cam' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(11,41): warning CS0649: Field 'RetryPanel.cardsRoot' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CameraRig.cs(7,40): warning CS0649: Field 'CameraRig.target' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(11,40): warning CS0649: Field 'Player.arrow' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(19,45): warning CS0649: Field 'Tutorial.demoWeb' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs(10,39): warning CS0649: Field 'TimerView.digits' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(9,47): warning CS0649: Field 'FxController.dusts' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(10,40): warning CS0649: Field 'AudioController.throwClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(12,37): warning CS0649: Field 'GameController.player' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(13,40): warning CS0649: Field 'LayoutController.rightCorner' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(8,46): warning CS0649: Field 'StageCard.enemySlots' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(20,44): warning CS0649: Field 'LayoutController.landscapeRoot' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(11,45): warning CS0649: Field 'Tutorial.tapRing' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Kunai.cs(6,45): warning CS0649: Field 'Kunai.sprite' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(12,40): warning CS0649: Field 'Tutorial.ghost' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(7,38): warning CS0649: Field 'StageCard.enemyIcons' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CameraRig.cs(6,37): warning CS0649: Field 'CameraRig.cam' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(13,40): warning CS0649: Field 'Tutorial.ghostFeet' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterLibrary.cs(8,39): warning CS0649: Field 'CharacterLibrary.icons' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(8,41): warning CS0649: Field 'RetryPanel.content' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(19,36): warning CS0649: Field 'GameController.masterText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(11,43): warning CS0649: Field 'GameController.fx' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(13,45): warning CS0649: Field 'Player.heldKunai' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+  CompilerServer: server - server processed compilation - Scripts
+
+_CopyFilesMarkedCopyLocal:
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.dll".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\DOTween.1.2.705\lib\net40\DOTween.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\DOTween.dll".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.dll".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.textmeshpro\3.0.6\TextMeshPro.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\TextMeshPro.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Vendor\UnityEngine.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ui\1.2.1\UnityEngine.UI.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UI.dll".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.urp\7.6\UnityEngine.UniversalRenderPipeline.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UniversalRenderPipeline.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.xml".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.xml".
+
+  Creating "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date" because "AlwaysCreate" was specified.
+
+  Touching "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date".
+
+CopyFilesToOutputDirectory:
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll".
+
+  Scripts -> F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.pdb" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.pdb".
+
+BridgeNetCompilerTask:
+  Bridge started
+
+      To enable detailed logging, configure "logging" in bridge.json.
+      https://github.com/bridgedotnet/Bridge/wiki/global-configuration#logging
+
+  Bridge done
+
+Done Building Project "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj" (Rebuild target(s)).
+
+
+Build succeeded.
+
+
+
+"F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj" (Rebuild target) (1) ->
+(CoreCompile target) -> 
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(14,41): warning CS0649: Field 'GameController.retryPanel' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(6,47): warning CS0649: Field 'FxController.explosions' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(26,41): warning CS0649: Field 'LunaController.storeZone' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterLibrary.cs(6,46): warning CS0649: Field 'CharacterLibrary.prefabs' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(40,44): warning CS0649: Field 'LayoutController.killTexts' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(16,40): warning CS0649: Field 'AudioController.killClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(10,46): warning CS0649: Field 'GameController.sound' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(7,42): warning CS0649: Field 'AudioController.source' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(22,42): warning CS0649: Field 'LunaController.musicSource' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(10,39): warning CS0649: Field 'Stage.barrels' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(8,47): warning CS0649: Field 'GameController.library' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(37,44): warning CS0649: Field 'LayoutController.roomTop' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(9,40): warning CS0649: Field 'Tutorial.mark' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(9,40): warning CS0649: Field 'GameController.cameraRig' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Enemy.cs(8,40): warning CS0649: Field 'Enemy.pivot' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(9,38): warning CS0649: Field 'Stage.enemies' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(18,40): warning CS0649: Field 'AudioController.explosionClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(21,40): warning CS0649: Field 'AudioController.masterKillVoice' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(14,45): warning CS0649: Field 'Tutorial.dragText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(18,45): warning CS0649: Field 'Tutorial.demoKunai' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Kunai.cs(7,45): warning CS0649: Field 'Kunai.trail' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(10,40): warning CS0649: Field 'Player.feet' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(14,40): warning CS0649: Field 'AudioController.hitWallClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(11,40): warning CS0649: Field 'Stage.playerStart' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(35,40): warning CS0649: Field 'LayoutController.cameraRig' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(30,42): warning CS0649: Field 'LayoutController.places' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(20,45): warning CS0649: Field 'Tutorial.dim' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(13,42): warning CS0649: Field 'Stage.guide' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(6,37): warning CS0649: Field 'LayoutController.cam' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(12,40): warning CS0649: Field 'LayoutController.leftCorner' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(20,36): warning CS0649: Field 'GameController.doubleText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(13,39): warning CS0649: Field 'GameController.tutorial' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(20,40): warning CS0649: Field 'AudioController.headshotVoice' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(12,47): warning CS0649: Field 'FxController.confetti' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(7,45): warning CS0649: Field 'GameController.luna' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\InputZone.cs(7,45): warning CS0649: Field 'InputZone.game' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs(7,36): warning CS0649: Field 'TimerView.tens' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(15,46): warning CS0649: Field 'LayoutController.targets' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Enemy.cs(9,40): warning CS0649: Field 'Enemy.feet' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(10,41): warning CS0649: Field 'StageCard.cover' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterView.cs(6,39): warning CS0649: Field 'CharacterView.animator' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(7,47): warning CS0649: Field 'FxController.hits' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(9,36): warning CS0649: Field 'StageCard.playerIcon' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Wipe.cs(11,40): warning CS0649: Field 'Wipe.body' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs(8,36): warning CS0649: Field 'TimerView.ones' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(9,42): warning CS0649: Field 'AudioController.voiceSource' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(17,35): warning CS0649: Field 'GameController.wipe' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(38,44): warning CS0649: Field 'LayoutController.timer' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(31,42): warning CS0649: Field 'LayoutController.portraitPlaces' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(15,40): warning CS0649: Field 'GameController.timer' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs(11,40): warning CS0649: Field 'TimerView.beat' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(22,40): warning CS0649: Field 'AudioController.doubleKillVoice' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(18,36): warning CS0649: Field 'GameController.headshotText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(12,36): warning CS0649: Field 'StageCard.pop' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(19,40): warning CS0649: Field 'AudioController.failClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(8,47): warning CS0649: Field 'FxController.smokes' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(12,45): warning CS0649: Field 'Player.arrowSprite' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(12,40): warning CS0649: Field 'AudioController.webClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(16,45): warning CS0649: Field 'Tutorial.tapText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(10,36): warning CS0649: Field 'RetryPanel.defeatIcon' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(12,42): warning CS0649: Field 'RetryPanel.cards' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(17,40): warning CS0649: Field 'AudioController.kickKillClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(32,42): warning CS0649: Field 'LayoutController.landscapePlaces' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(16,38): warning CS0649: Field 'GameController.stages' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(9,36): warning CS0649: Field 'RetryPanel.defeat' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(15,36): warning CS0649: Field 'Player.kunai' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(24,43): warning CS0649: Field 'LunaController.CTA' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(14,45): warning CS0649: Field 'Player.web' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(16,46): warning CS0649: Field 'LayoutController.portraitSlots' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(17,46): warning CS0649: Field 'LayoutController.landscapeSlots' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(8,38): warning CS0649: Field 'Stage.blocks' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(28,43): warning CS0649: Field 'LayoutController.portraitOnly' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterView.cs(7,50): warning CS0649: Field 'CharacterView.body' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(17,45): warning CS0649: Field 'Tutorial.demoArrow' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(11,41): warning CS0649: Field 'StageCard.selected' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(8,40): warning CS0649: Field 'Player.viewRoot' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(10,40): warning CS0649: Field 'Tutorial.hand' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Stage.cs(15,38): warning CS0649: Field 'Stage.guideEnemies' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterView.cs(9,35): warning CS0649: Field 'CharacterView.hasPoses' is never assigned to, and will always have its default value false [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(11,47): warning CS0649: Field 'FxController.souls' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Wipe.cs(9,37): warning CS0649: Field 'Wipe.cam' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(11,41): warning CS0649: Field 'RetryPanel.cardsRoot' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CameraRig.cs(7,40): warning CS0649: Field 'CameraRig.target' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(11,40): warning CS0649: Field 'Player.arrow' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(19,45): warning CS0649: Field 'Tutorial.demoWeb' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\TimerView.cs(10,39): warning CS0649: Field 'TimerView.digits' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\FxController.cs(9,47): warning CS0649: Field 'FxController.dusts' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\AudioController.cs(10,40): warning CS0649: Field 'AudioController.throwClip' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(12,37): warning CS0649: Field 'GameController.player' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(13,40): warning CS0649: Field 'LayoutController.rightCorner' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(8,46): warning CS0649: Field 'StageCard.enemySlots' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(20,44): warning CS0649: Field 'LayoutController.landscapeRoot' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(11,45): warning CS0649: Field 'Tutorial.tapRing' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Kunai.cs(6,45): warning CS0649: Field 'Kunai.sprite' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(12,40): warning CS0649: Field 'Tutorial.ghost' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\StageCard.cs(7,38): warning CS0649: Field 'StageCard.enemyIcons' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CameraRig.cs(6,37): warning CS0649: Field 'CameraRig.cam' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Tutorial.cs(13,40): warning CS0649: Field 'Tutorial.ghostFeet' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\CharacterLibrary.cs(8,39): warning CS0649: Field 'CharacterLibrary.icons' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\RetryPanel.cs(8,41): warning CS0649: Field 'RetryPanel.content' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(19,36): warning CS0649: Field 'GameController.masterText' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(11,43): warning CS0649: Field 'GameController.fx' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+  F:\UnityProjects\TMHF_V03\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\Gameplay\Player.cs(13,45): warning CS0649: Field 'Player.heldKunai' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+    103 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:07.82
+
+Source code compiled successfully!
+∩╗┐
+[ error ] $∩╗┐
+Diagnostics gathered successfully
+[ Stage3 ] Code compiled and bundled successfully.
+[ Stage4 ] Target platform: playground
+[ Stage4 ] Package bundled successfully
+navigateto:https://assets-lunalabs-io.s3-accelerate.amazonaws.com/uploads%2Fdirect%2F62aac2cca63a2960c17265d8b1f03efa%2FC1_2612_TamNTM_TMHF_V03_YenTTH_build.zip
+[ Stage4 ] Package uploaded successfully

@@ -1,0 +1,41 @@
+{
+  "ignores": [],
+  "groups": [
+    [
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/AudioController.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/GameController.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Barrel.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Stage.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/CameraRig.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LayoutController.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Enemy.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Kunai.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Player.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/CharacterView.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/CharacterLibrary.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/RetryPanel.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/PopIn.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/StageCard.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/GameTypes.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Tutorial.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LunaController.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Block.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/InputZone.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/FxController.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/TimerView.cs",
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Wipe.cs"
+    ],
+    [
+      "F:/UnityProjects/TMHF_V03/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Gameplay/Bob.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/Properties/AssemblyInfo.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/Sources/OtherDummyScript.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/obj/Debug/.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+    ]
+  ]
+}
