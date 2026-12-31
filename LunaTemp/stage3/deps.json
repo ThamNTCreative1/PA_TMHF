@@ -1,0 +1,26 @@
+{
+  "ignores": [],
+  "groups": [
+    [
+      "F:/UnityProjects/TMHF_V02/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/AudioController.cs",
+      "F:/UnityProjects/TMHF_V02/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/GameController.cs",
+      "F:/UnityProjects/TMHF_V02/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/SkinCard.cs",
+      "F:/UnityProjects/TMHF_V02/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/SkinTab.cs",
+      "F:/UnityProjects/TMHF_V02/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LunaController.cs",
+      "F:/UnityProjects/TMHF_V02/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LayoutController.cs",
+      "F:/UnityProjects/TMHF_V02/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/SkinPreview.cs"
+    ],
+    [
+      "F:/UnityProjects/TMHF_V02/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/PulseScale.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/Properties/AssemblyInfo.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/Sources/OtherDummyScript.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/obj/Debug/.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+    ]
+  ]
+}
